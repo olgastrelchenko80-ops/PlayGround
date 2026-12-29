@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Godspire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="worldLabel"><span>THE</span><strong>EMERALD ISLES</strong></div>
+  <header class="topbar">
+    <div class="brand"><div class="sigil">G</div><div><b>GODSPIRE</b><small>WORLD BUILDER</small></div></div>
+    <div class="stats">
+      <div class="stat"><span class="icon people">●</span><b id="pop">12</b><small>POPULATION</small></div>
+      <div class="stat"><span class="icon wood">◆</span><b id="wood">240</b><small>WOOD</small></div>
+      <div class="stat"><span class="icon stone">⬟</span><b id="stone">180</b><small>STONE</small></div>
+      <div class="stat"><span class="icon food">▲</span><b id="food">160</b><small>FOOD</small></div>
+    </div>
+    <button id="pause" class="round" title="Pause">Ⅱ</button>
+  </header>
+
+  <aside id="leftPanel" class="panel">
+    <div class="panelTitle">DIVINE TOOLS</div>
+    <button class="tool active" data-tool="human"><span class="toolIcon humanIcon">♟</span><span><b>Human</b><small>Send a villager</small></span><em>FREE</em></button>
+    <button class="tool" data-tool="house"><span class="toolIcon houseIcon">⌂</span><span><b>Build House</b><small>+5 population</small></span><em>40◆</em></button>
+    <button class="tool" data-tool="farm"><span class="toolIcon farmIcon">❋</span><span><b>Plant Farm</b><small>Produces food</small></span><em>25◆</em></button>
+    <button class="tool" data-tool="forest"><span class="toolIcon forestIcon">♠</span><span><b>Plant Forest</b><small>Produces wood</small></span><em>15◆</em></button>
+    <button class="tool" data-tool="stone"><span class="toolIcon mineIcon">⬟</span><span><b>Quarry</b><small>Produces stone</small></span><em>50◆</em></button>
+    <button class="tool" data-tool="road"><span class="toolIcon roadIcon">═</span><span><b>Road</b><small>Connect the town</small></span><em>5◆</em></button>
+  </aside>
+
+  <aside class="panel right">
+    <div class="panelTitle">WORLD POWERS <span id="blessing">3</span></div>
+    <button class="power" data-power="blessing"><span>✦</span><b>Blessing</b><small>Speed growth</small></button>
+    <button class="power" data-power="rain"><span>≋</span><b>Rain</b><small>Restore crops</small></button>
+    <button class="power" data-power="storm"><span>ϟ</span><b>Storm</b><small>Shape the realm</small></button>
+  </aside>
+
+  <div id="toast" class="toast"></div>
+  <div class="bottom">
+    <div id="season"><span>SPRING</span><b>DAY <i id="day">1</i></b></div>
+    <div class="speeds"><button data-speed="0">Ⅱ</button><button class="active" data-speed="1">▶</button><button data-speed="2">▶▶</button></div>
+  </div>
+
+  <div id="help">DRAG TO PAN · SCROLL TO ZOOM · CLICK TO PLACE</div>
+  <script src="game.js"></script>
+</body>
+</html>
